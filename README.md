@@ -1,16 +1,19 @@
 <p align="center">
+  <img src="banner.webp" width="820" alt="TissByte">
+</p>
+<p align="center">
   <img src="logo.png" width="128" alt="MobiMount">
 </p>
 
 <h3 align="center">Plug in your Android phone. Its files are there.</h3>
 
 <p align="center">
-  <a href="https://github.com/TissByte/MobiMount-Releases/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/TissByte/MobiMount-Releases?label=download&color=215EA8&style=for-the-badge"></a>
+  <a href="https://github.com/TissByte/MobiMount-Releases/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/TissByte/MobiMount-Releases?label=download&color=FBE9C0&labelColor=121110&style=for-the-badge"></a>
 </p>
 <p align="center">
-  <img alt="macOS 14+" src="https://img.shields.io/badge/macOS-14%2B-0A1F5C?logo=apple&logoColor=white">
-  <img alt="French and English" src="https://img.shields.io/badge/languages-FR%20%7C%20EN-D9A94E">
-  <img alt="No account, no analytics" src="https://img.shields.io/badge/account%20%26%20analytics-none-23905C">
+  <img alt="macOS 14+" src="https://img.shields.io/badge/macOS-14%2B-FBE9C0?labelColor=121110&logo=apple&logoColor=white">
+  <img alt="French and English" src="https://img.shields.io/badge/languages-FR%20%7C%20EN-FBE9C0?labelColor=121110">
+  <img alt="No account, no analytics" src="https://img.shields.io/badge/account%20%26%20analytics-none-FBE9C0?labelColor=121110">
 </p>
 
 <p align="center">
