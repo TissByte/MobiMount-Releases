@@ -1,8 +1,5 @@
 <p align="center">
-  <img src="banner.webp" width="820" alt="TissByte">
-</p>
-<p align="center">
-  <img src="logo.png" width="128" alt="MobiMount">
+  <img src="banner.png" width="900" alt="MobiMount by TissByte: a phone in chrome and glass standing in a disk, beside the name">
 </p>
 
 <h3 align="center">Plug in your Android phone. Its files are there.</h3>
